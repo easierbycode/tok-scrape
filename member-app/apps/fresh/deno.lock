@@ -35,7 +35,7 @@
     "npm:@sveltejs/vite-plugin-svelte@^6.2.1": "6.2.4_svelte@5.55.5__acorn@8.16.0_vite@7.3.2__picomatch@4.0.4",
     "npm:esbuild-wasm@~0.25.11": "0.25.12",
     "npm:esbuild@0.25.7": "0.25.7",
-    "npm:phaser@4": "4.0.0",
+    "npm:phaser@^4.3.0": "4.3.0",
     "npm:preact-render-to-string@^6.6.3": "6.6.7_preact@10.29.1",
     "npm:preact@^10.27.2": "10.29.1",
     "npm:preact@^10.28.2": "10.29.1",
@@ -1027,8 +1027,8 @@
     "obug@2.1.1": {
       "integrity": "sha512-uTqF9MuPraAQ+IsnPf366RG4cP9RtUi7MLO1N3KEc+wb0a6yKpeL0lmk2IB1jY5KHPAlTc6T/JRdC/YqxHNwkQ=="
     },
-    "phaser@4.0.0": {
-      "integrity": "sha512-f9oYpu3/UymB5JJDZRqOsNQm5FkMMC7u8eL8yQuqGAa54wTbgE2QbTOn70vgvlOVuYeQcw2mOQ52PpJHBSBkfQ==",
+    "phaser@4.3.0": {
+      "integrity": "sha512-3/VFxWdV8JAS2CFrvYkvnzVb893g4fKEhFaSpcYCJZ58vxDFYrdVi8/q8dVrI0+bvYON4emLxDf2s0uirufBgQ==",
       "dependencies": [
         "eventemitter3"
       ]
@@ -1175,7 +1175,7 @@
       "jsr:@fresh/plugin-vite@^1.1.2",
       "npm:@preact/signals@^2.5.0",
       "npm:@sveltejs/vite-plugin-svelte@^6.2.1",
-      "npm:phaser@4",
+      "npm:phaser@^4.3.0",
       "npm:preact@^10.27.2",
       "npm:svelte@^5.39.0",
       "npm:vite@^7.1.3"
